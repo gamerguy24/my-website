@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TwistcasterLive Media — West Georgia &amp; East Alabama Weather</title>
-    <meta name="description" content="Weather coverage and storm chasing across West Georgia and East Alabama. Live coverage, the Echo Radar app, and severe weather updates from TwistcasterLive Media.">
+    <meta name="description" content="Weather coverage and storm chasing across West Georgia and East Alabama. Live coverage and severe weather updates from TwistcasterLive Media.">
     <meta name="theme-color" content="#000000">
     <link rel="icon" type="image/png" href="favicon.png">
 
@@ -40,7 +40,6 @@
                 <ul class="nav-list">
                     <li><a class="nav-link" href="#home">Home</a></li>
                     <li><a class="nav-link" href="#stream">Watch Live</a></li>
-                    <li><a class="nav-link" href="#echo-radar">Echo Radar</a></li>
                     <li><a class="nav-link" href="#team">Team</a></li>
                     <li class="has-menu">
                         <button class="nav-link" aria-expanded="false">Sponsors<span class="caret" aria-hidden="true"></span></button>
@@ -159,28 +158,6 @@
             </section>
         </div>
 
-        <!-- ============ Echo Radar ============ -->
-        <div id="tab-echo-radar" class="tab-content">
-            <header class="page-hero" style="--bg: url('img/supercell-dusk.webp')">
-                <h1 class="hero-title">Echo Radar</h1>
-                <p class="hero-sub">Free for Windows</p>
-            </header>
-            <section class="dark-section">
-                <div class="wrap split">
-                    <div>
-                        <h2 class="serif">Radar on Your Desktop</h2>
-                        <p class="lead">Our free Windows app delivers real-time weather radar, storm tracking, and severe-weather alerts right to your desktop. Built for storm chasers and weather watchers across West Georgia and beyond.</p>
-                        <a class="btn" href="https://apps.microsoft.com/detail/9NBFQ0C936T0?hl=en-us&gl=US&ocid=pdpshare" target="_blank" rel="noopener noreferrer">Get it on the Microsoft Store</a>
-                    </div>
-                    <ol class="features">
-                        <li><strong>Live Radar</strong><span>High-resolution, real-time radar imagery.</span></li>
-                        <li><strong>Severe Alerts</strong><span>Watches and warnings the moment they issue.</span></li>
-                        <li><strong>Storm Tracking</strong><span>Follow cells and outlooks as they develop.</span></li>
-                    </ol>
-                </div>
-            </section>
-        </div>
-
         <!-- ============ Team ============ -->
         <div id="tab-team" class="tab-content">
             <header class="page-hero" style="--bg: url('img/tornado.webp')">
@@ -216,29 +193,7 @@
             </header>
             <section class="dark-section">
                 <div class="wrap">
-                    <ul class="cards sponsors">
-                        <li>
-                            <a class="card sponsor" href="https://www.miops.com/" target="_blank" rel="noopener">
-                                <span class="sponsor-logo"><img src="https://i.imgur.com/DAYfgLW.jpg" alt="MIOPS" loading="lazy"></span>
-                                <strong class="serif">MIOPS</strong>
-                                <span>Lightning Trigger Partner</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="card sponsor" href="https://www.facebook.com/share/1AEn6WE2TK/" target="_blank" rel="noopener">
-                                <span class="sponsor-logo"><img src="https://i.imgur.com/jpmhP0i.jpg" alt="By His Grace" loading="lazy"></span>
-                                <strong class="serif">By His Grace</strong>
-                                <span>Faith Based Partnership</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="card sponsor" href="https://www.tiktok.com/@globalptt?_r=1&_t=ZP-92uLt6rrOpy" target="_blank" rel="noopener">
-                                <span class="sponsor-logo on-dark"><img src="https://i.imgur.com/Xpwx3iq.png" alt="Global Ptt" loading="lazy"></span>
-                                <strong class="serif">Global Ptt</strong>
-                                <span>Communications Partner</span>
-                            </a>
-                        </li>
-                    </ul>
+                    <p class="lead center narrow">Interested in partnering with TwistcasterLive Media? Reach out to us on social media.</p>
                 </div>
             </section>
         </div>
@@ -426,11 +381,7 @@
                 toggle.setAttribute('aria-expanded', 'false');
             }
 
-            // Old links used #vortex before the app was renamed
-            const aliases = { vortex: 'echo-radar' };
-
             function show(name) {
-                name = aliases[name] || name;
                 let panel = document.getElementById('tab-' + name);
                 if (!panel || panel.hidden) { name = 'home'; panel = document.getElementById('tab-home'); }
 
