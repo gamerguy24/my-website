@@ -382,7 +382,12 @@
 
             function show(name) {
                 let panel = document.getElementById('tab-' + name);
-                if (!panel || panel.hidden) { name = 'home'; panel = document.getElementById('tab-home'); }
+                if (!panel || panel.hidden) {
+                    name = 'home';
+                    panel = document.getElementById('tab-home');
+                    // Clear stale links (e.g. removed pages) from the address bar
+                    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+                }
 
                 panels.forEach(p => p.classList.toggle('active', p === panel));
 
