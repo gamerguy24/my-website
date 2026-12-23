@@ -4,6 +4,8 @@
   "description": "West Georgia TV streaming platform",
   "main": "public/index.html",
   "scripts": {
-    "build": "echo \"No build step required\" && exit 0"
+    "build": "echo \"No build step required\" && exit 0",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
   }
 }
