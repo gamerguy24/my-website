@@ -56,7 +56,6 @@
                         <button class="nav-link" aria-expanded="false">More<span class="caret" aria-hidden="true"></span></button>
                         <ul class="submenu">
                             <li><a href="#faithcast-tv">FAITHCAST TV</a></li>
-                            <li><a href="#sports">Sports</a></li>
                             <li><a href="#newyear">New Year</a></li>
                         </ul>
                     </li>
@@ -359,6 +358,11 @@
                         </li>
                     </ul>
 
+                    <h2 class="caps section-label">Live Sports Scores</h2>
+                    <div class="scoreboard">
+                        <iframe src="https://scorestream.com/widgets/scoreboards/horz?userWidgetId=68232" title="FaithCast TV live sports scoreboard" scrolling="no"></iframe>
+                    </div>
+
                     <h2 class="caps section-label">Local Outdoorsmen Shows</h2>
                     <ul class="cards">
                         <li class="card"><strong class="serif">NiteLife Coon Hunting</strong><span>Host: Bro. Daniel Buchanan</span></li>
@@ -373,21 +377,6 @@
                         <p><strong>Product owners:</strong> If you're interested in providing equipment, please contact us.</p>
                         <p><strong>All sponsors:</strong> For more information on sponsorship opportunities, please contact us.</p>
                         <p>Contact us by email: <a href="mailto:faithcastsponsorship@gmail.com">faithcastsponsorship@gmail.com</a></p>
-                    </div>
-                </div>
-            </section>
-        </div>
-
-        <!-- ============ Sports ============ -->
-        <div id="tab-sports" class="tab-content">
-            <header class="page-hero">
-                <h1 class="hero-title">Sports</h1>
-                <p class="hero-sub">Local scores</p>
-            </header>
-            <section class="dark-section">
-                <div class="wrap">
-                    <div class="scoreboard">
-                        <iframe src="https://scorestream.com/widgets/scoreboards/horz?userWidgetId=68232" title="scoreboardhome" scrolling="no"></iframe>
                     </div>
                 </div>
             </section>
@@ -457,6 +446,7 @@
             }
 
             function show(name) {
+                if (name === 'sports') name = 'faithcast-tv';
                 let panel = document.getElementById('tab-' + name);
                 if (!panel || panel.hidden) {
                     name = 'home';
@@ -476,7 +466,7 @@
                     m.querySelector('button').classList.toggle('active', !!m.querySelector('a.active'));
                 });
 
-                if (name === 'sports') loadScoreStreamWidget();
+                if (name === 'faithcast-tv') loadScoreStreamWidget();
             }
 
             menus.forEach(m => {
